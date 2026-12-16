@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "contexts": 100,
+  "labels": 4800,
+  "total_tokens": 87537,
+  "max_tokens": 934,
+  "tokenization_matches_whole_prompt": true,
+  "model_forward_calls": 0,
+  "sha256": "4c65ddd5b7684f8f18fb19d066cd79c08a002e69be80e72e9d02fd4198a0d0a0"
+}

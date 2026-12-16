@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "contexts": 100,
+  "measurement_scores": 4800,
+  "fit_branches": 60,
+  "fit_starts": 960,
+  "primary_midpoint_minus_point_MSE": 0.0004482973690507194,
+  "primary_fold_differences": [
+    0.000650989628165087,
+    0.0012115032029768463,
+    0.00037899359311679287,
+    4.364321751215705e-10,
+    -1.5437304212717606e-11
+  ],
+  "better_folds": 1,
+  "worse_folds": 4,
+  "ties": 0,
+  "population_confidence_interval": null,
+  "reason_no_CI": "Onlyfive dependent crossvalidation folds on one shared benchmark/model; finite descriptive audit",
+  "primary_mean_envelope_width": 0.01685599366802505,
+  "primary_mean_empirical_coverage": 0.019743589743589744,
+  "nonconverged_starts": 0,
+  "seconds": 7.817649841308594
+}

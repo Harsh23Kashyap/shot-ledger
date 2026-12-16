@@ -1,0 +1,9 @@
+{
+  "sealed_utc": "2026-12-16T07:01:01.838152+00:00",
+  "sha256": {
+    "first-results/contexts.jsonl": "58cf09d181b6b263321750d074bc529c367eaeac8df325ccfff47160785c9134",
+    "first-results/full-model-equivalence.json": "b1dfd280fbcea1e54d787452d770e199392a1cf50d43b3b6749197a02caecdc3",
+    "first-results/execution-complete.json": "ccfeea6e5685c585fb503b883caac43aa0b673d043f41431591af09d616f6464",
+    "first-results/execution-start.json": "b3a76263447130a9dfd41a281f2cd33e21e0b30bc8ffb73ba58ba9d5af51c7d8"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "creak-dev.jsonl",
+    "url": "https://raw.githubusercontent.com/yasumasaonoe/creak/5e892b28b6dad3e87769cfc01f00a6577ca44068/data/creak/dev.json",
+    "sha256": "de61800bb7d0c07a9d5b8abdf4c1604db21151bdfcb13a284db112a531bf3455",
+    "bytes": 382480
+  },
+  {
+    "path": "creak-README.md",
+    "url": "https://raw.githubusercontent.com/yasumasaonoe/creak/5e892b28b6dad3e87769cfc01f00a6577ca44068/README.md",
+    "sha256": "0ed36543d0c1fb3cfdf28d5a29c750d07c747a2139238ffc556ec48f18ae648a",
+    "bytes": 3164
+  },
+  {
+    "path": "creak-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/yasumasaonoe/creak/5e892b28b6dad3e87769cfc01f00a6577ca44068/LICENSE.txt",
+    "sha256": "f7f5e44a934c93f4415e5c11515051ff9a72f1c24f5200ff84af2c96c26dc5f0",
+    "bytes": 1121
+  }
+]

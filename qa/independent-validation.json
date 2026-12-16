@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "scores": 4800,
+  "contexts": 100,
+  "branches": 60,
+  "starts": 960,
+  "scope": "Independent arithmetic/formulas/splits/envelopes/metrics from saved outputs; only one context had a separate full-model equivalence call",
+  "primary_difference": 0.0004482973690507194
+}

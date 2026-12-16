@@ -1,0 +1,8 @@
+{
+  "started_utc": "2026-12-16T06:59:07.982954+00:00",
+  "head": "fca7820bfa663404efdd32e41cc0bace2f8c327c",
+  "device": "mps",
+  "dtype": "float32",
+  "expected_contexts": 100,
+  "expected_scores": 4800
+}

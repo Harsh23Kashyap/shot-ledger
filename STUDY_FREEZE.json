@@ -1,0 +1,15 @@
+{
+  "state": "prospective_before_any_study_model_forward",
+  "sha256": {
+    "PROTOCOL.md": "c64ed0684f377481f5b9f6b47ebe802bcc973dd4b0e57b996e166c7e384ed4ec",
+    "SOURCE_READING.md": "2fbfd19a407f3f1e7e1f0e7143d73f2109303a6b845beef3709138e6f8b74e82",
+    "PROMPT_INPUTS.jsonl": "4c65ddd5b7684f8f18fb19d066cd79c08a002e69be80e72e9d02fd4198a0d0a0",
+    "sources/creak-dev.jsonl": "de61800bb7d0c07a9d5b8abdf4c1604db21151bdfcb13a284db112a531bf3455",
+    "qa/model-files.json": "e4022fffb18820efa0ace712773ade28e3b23430f6624097b51815e130892ddd",
+    "study/collect.py": "16aaa80e95c2836ac6a76976cf3bea6841d37ac9ab8c246f384c5e73bfd8721b",
+    "study/laws.py": "ce18528b3efaa950a0c12e67c104ca9ad4c943865eb4b08d1d8bb3ff0901a771",
+    "study/validate.py": "85a35d271e7278be99edac7c30e18389a74f2cb34a824e15404ebc43a4ca7c72",
+    "study/prepare.py": "14079f53f018ded44a52d8b9029721f50a12d72e1f56f750551f58cae2240118",
+    "study/analyze.py": "d7976f456b1135af33090b8aeb1bd1d365ab76038a1e9324a45ec26ea2083b34"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "First unchanged measurement and analysis evidence",
+  "sha256": {
+    "first-results/contexts.jsonl": "58cf09d181b6b263321750d074bc529c367eaeac8df325ccfff47160785c9134",
+    "first-results/full-model-equivalence.json": "b1dfd280fbcea1e54d787452d770e199392a1cf50d43b3b6749197a02caecdc3",
+    "first-results/execution-complete.json": "ccfeea6e5685c585fb503b883caac43aa0b673d043f41431591af09d616f6464",
+    "first-results/execution-start.json": "b3a76263447130a9dfd41a281f2cd33e21e0b30bc8ffb73ba58ba9d5af51c7d8",
+    "first-analysis/summary.json": "4a0cc408371fef1f6609b409d2ee928ee6928158dae6f5f8faf55158e891bf18",
+    "first-analysis/fits.jsonl": "19b85e067866649b9d19085dc1431de3c98661d44baa37cb20d11d0f478412b3",
+    "qa/independent-validation.json": "2dfafd997cd11f5c0cf03c33a47eb17cdaf919c20b93614c9fe3591afa88d791"
+  }
+}
