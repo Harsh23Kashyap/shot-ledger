@@ -1,7 +1,7 @@
 {
   "files": {
     "THIRD_PARTY_NOTICES.md": "45d59d6e6a8688fb5611e29acf2fddc0458cfb02fd8064d14f30e7f1861efce4",
-    "app.js": "95e89353d635fdf84ccf9ea836f753bbaaf693e9758a8dfb4d376484c67fa91d",
+    "app.js": "21d7ec5040022874f462ee208a51ecaf983a015aa7973e9ee3e28f4ac6e7be9a",
     "data/0-16-bayesian.json": "899215ba84aa66396a07b87f0f0ed5cfec3ebe18fa0032db5ec39cf6af6b57b8",
     "data/0-16-bounded.json": "491729ca0fd20d4776bc3cc7d8b7f306944b2bc13c5106efe95c1242d9dd8571",
     "data/0-16-logistic.json": "6c552ddcd200c1db1bd9b53c18350b93048fcbc9893b31b53037e7e35a3736b8",
@@ -62,14 +62,14 @@
     "data/4-8-bounded.json": "c38a184586572a34738d97461741cef911b6b16c17b4f430d07f902a517c5471",
     "data/4-8-logistic.json": "7d6c6b271aca666d3315b94d8fd76faff6c081a30f3432203da7a8ca9b16ba2e",
     "data/4-8-power.json": "405f81d56a8eff29d178eb65adab96c199373e6931142a01f96794332e0f6475",
-    "data/manifest.json": "ab1f6ae664df49e628406b1218d415c51960c1bd63b4945330c02f2f32f17c2e",
-    "data/overview.json": "01793888f1b761dc2ae0abfb2bd83532c654deef1d4e5d872ae704d0c71b5b12",
+    "data/manifest.json": "709f36a5fb1b60b94298a6e00826922c7ff2a7f1dd8e4a3424ba5f343f3eb7ef",
+    "data/overview.json": "b6516348cc6ea9faf3a092823bbbfe7507ddeae69f80e8561c4c02c54b527ce8",
     "fonts/fraunces-OFL.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
     "fonts/fraunces-normal-100-900-latin.woff2": "a13be4a478091af9a71cf3dbeef2c8e94ef1f7a4e26cea745eb1cb9114faae98",
     "fonts/public-sans-OFL.txt": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac",
     "fonts/public-sans-normal-100-900-latin.woff2": "c1b6da516e0062e9c2f341b3a51dd2d621d946da72f06c6cfe05fd9d2dd8622d",
     "index.html": "f89e51de251fcd5a457c9ae247decec046c5a214143940714e19b786826f5683",
-    "integrity.js": "df8d3da708948b70a5a99f049442ae1cc2f47b81649dbd0b0ce952864f41f894",
+    "integrity.js": "1d6dc32677771240f3ec2628daabccd87e26c3e166c34d030ee7cccbfbda9907",
     "presentation.js": "f49641658329df7f3e39d4cc18bb6de6db9314e47247a678c3ff6499be2f45f1",
     "style.css": "8fde8e851c171a96d577eed5b926636b44ba65bd53fc1e44d7540bd5c33ad35a"
   }
